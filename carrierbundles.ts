@@ -389,12 +389,12 @@ async function doOnline() {
 
 export function manualversion()
 {
-    return "27.3";
+    return "27.3 and 27.4 beta 1";
 }
 
 doLocal('27.3-RaveC24C69.V63V64OS')
 await doOnline();
-//doLocal('')
+doLocal('27.4b1-RaveDSeed24D5036h.V63V64DeveloperOS')
 
 fs.writeFileSync(Path.join(__dirname, 'version.txt'), manualversion());
 fs.writeFileSync(Path.join(__dirname, 'processed.json'), JSON.stringify(networks, null, 2));

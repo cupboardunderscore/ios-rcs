@@ -137,13 +137,13 @@ PLMN;countycode;carriername;url;bundlename
 314330;US;Nova Labs;;;
 314360;US;Oceus Networks;https://oceus.io;;
 314440;US;TGS;http://www.tgs-net.com;;
-314720;US;OXIO;https://oxio.com;;
+314720;US;OXIO;https://oxio.com;314720;
 314730;US;TextNow;https://www.textnow.com;;
 314970;US;Popcorn;https://www.popcorn.space;314970;
 334030;MX;Carrier;http://www.movistar.com.mx/atencion-cliente;;
 334140;MX;Red Compartida;https://www.sct.gob.mx/red-compartida/;;
 334160;MX;Televisión Internacional;http://www.cablevision.com.mx;;
-334170;MX;OXIO Mobile;https://oxio.com/;;
+334170;MX;OXIO Mobile;https://oxio.com/;334170;
 334230;MX;vinoc;https://vinoc.mx;;
 346007;KY;Paradise Mobile;https://paradisemobile.ky;;
 425009;IL;We4G;https://we-com.co.il;;
@@ -184,9 +184,9 @@ PLMN;countycode;carriername;url;bundlename
 313460_GID1-6624;US;Mobi;http://mobi.com;Mobi;
 313460_GID1-7911;US;Popcorn;https://www.popcorn.space;314970;
 314560_GID1-2273;US;Cape;https://www.cape.co;Cape_US;
-314720_GID1-4F58494F2E696FFFFFFFFFFFFFFFFFFF;US;;;;
+314720_GID1-4F58494F2E696FFFFFFFFFFFFFFFFFFF;US;OXIO;https://oxio.com;314720;
 334030_GID1-00_GID2-00;MX;bait;https://mibait.com;;
-334170_GID1-4F58494F2E696FFFFFFFFFFFFFFFFFFF;MX;;;;
+334170_GID1-4F58494F2E696FFFFFFFFFFFFFFFFFFF;MX;OXIO Mobile;https://oxio.com/;334170;
 
 //manualy tagged using wikipedia, apn urls and random links inside bundles
 //i spent way too much time on this, shameless plug uwu https://github.com/cupboardunderscore
